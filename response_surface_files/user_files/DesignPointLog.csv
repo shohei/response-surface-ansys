@@ -1,0 +1,32 @@
+﻿# 
+# This file contains the parameter values of the Design Points successfully updated by Ansys Workbench.
+# Project name: response_surface
+# Creation date: 04/16/2026 17:29:19
+# 
+# 04/16/2026 17:29:19
+# The parameters defined in the project are:
+# ,P1 - breadth [mm],P2 - depth [mm]
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2
+DP 0,40,30
+# 
+# A non parametric change occurred and invalidated design point results.
+# 04/16/2026 17:33:27
+# 
+# 
+# 04/16/2026 17:36:11
+# Parameters have been added and/or removed. The parameters now defined in the project are:
+# ,P1 - breadth [mm],P2 - depth [mm],P3 - Safety Factor Minimum
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2,P3
+DP 1,35,25,1.5427512895394542
+DP 2,35,30,2.14574218161436
+DP 3,35,35,2.7871992089303217
+DP 4,39.5,25,1.7718161391170695
+DP 5,39.5,30,2.4540092796139912
+DP 6,39.5,35,3.17917990091234
+DP 7,44,25,1.9543906382720342
+DP 8,44,30,2.6949261198763161
+DP 9,44,35,3.4965518133520828

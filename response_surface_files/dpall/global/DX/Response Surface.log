@@ -1,0 +1,11 @@
+__________________________________________________________________________________________________________________________________
+                                                          P3                                                                      
+__________________________________________________________________________________________________________________________________
+Generation 12
+
+Rank = 1 , Polynomial Regression
+ member 0, weight = 1,Polynomial Regression, Polynomial Type = Full Quadratic, Output Transformation Type = Yeo-Johnson, Confidence Level = 0.05
+ GOFs: RMSE = 2.87824e-07, PRESS_RMSE = 7.98055e-07, PRESS_R2 = 1, PRESS_RMAE = 1.99258e-06, PRESS_RAAE = 1.16527e-06
+
+
+
